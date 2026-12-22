@@ -46,12 +46,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ── 3. Scroll Reveal ────────────────────────────────────
     const revealElements = document.querySelectorAll('.scroll-reveal');
+    const skillCards     = document.querySelectorAll('.skills-card');
 
     // Skip animations when user prefers reduced motion
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (prefersReducedMotion) {
         revealElements.forEach(el => el.classList.add('active'));
+        skillCards.forEach(card => card.classList.add('active'));
     } else {
         const revealObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -63,6 +65,22 @@ document.addEventListener('DOMContentLoaded', () => {
         }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
         revealElements.forEach(el => revealObserver.observe(el));
+
+        const skillObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const card = entry.target;
+                    const delay = (Number(card.dataset.revealIndex) || 0) * 50;
+                    setTimeout(() => card.classList.add('active'), delay);
+                    observer.unobserve(card);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+        skillCards.forEach((card, i) => {
+            card.dataset.revealIndex = String(i % 3);
+            skillObserver.observe(card);
+        });
     }
 
     // ── 4. Project Card Spotlight (mouse-move glow) ─────────

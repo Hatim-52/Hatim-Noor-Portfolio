@@ -6,7 +6,7 @@
 
     <!-- Primary Meta -->
     <title>Hatim Noor - AI Engineer | RAG &amp; Agentic LLM Apps</title>
-    <meta name="description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, PDF Chat &amp; Chunking Studio.">
+    <meta name="description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, LogGuard AI.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://portfolio-hatim52.netlify.app/">
@@ -15,14 +15,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://portfolio-hatim52.netlify.app/">
     <meta property="og:title" content="Hatim Noor - AI Engineer | RAG &amp; Agentic LLM Apps">
-    <meta property="og:description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, PDF Chat &amp; Chunking Studio.">
+    <meta property="og:description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, LogGuard AI.">
     <meta property="og:image" content="https://portfolio-hatim52.netlify.app/og-image.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://portfolio-hatim52.netlify.app/">
     <meta name="twitter:title" content="Hatim Noor - AI Engineer | RAG &amp; Agentic LLM Apps">
-    <meta name="twitter:description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, PDF Chat &amp; Chunking Studio.">
+    <meta name="twitter:description" content="B.Tech Computer Technology graduate (2026) building RAG and agentic LLM applications in Python. Projects: AI Due Diligence Copilot, Stock Monitor Agent, LogGuard AI.">
     <meta name="twitter:image" content="https://portfolio-hatim52.netlify.app/og-image.png">
 
     <!-- Google Fonts -->
@@ -74,7 +74,7 @@
 
                 <p class="hero-intro fade-in">
                     B.Tech Computer Technology graduate (2026) building retrieval-augmented generation and agentic LLM applications in Python.
-                    Shipped 3 end-to-end AI projects, including a deployed full-stack RAG platform.
+                    Built end-to-end AI projects, including a deployed full-stack RAG platform.
                 </p>
 
                 <div class="hero-cta fade-in">
@@ -121,17 +121,32 @@
         <section id="about" class="about-section scroll-reveal">
             <div class="container">
                 <h2 class="section-title">About Me</h2>
-                <div class="about-text">
-                    <p>
-                        I'm a B.Tech Computer Technology graduate (Batch 2026, KITS Ramtek / RTMNU, Nagpur) focused on building
-                        retrieval-augmented generation and agentic AI systems in Python. My projects are tested end-to-end,
-                        deployed where possible, and built with real data — not toy examples.
-                    </p>
-                    <p>
-                        I enjoy working across the full stack: FastAPI backends, React frontends, vector databases,
-                        and LLM integrations that run on cloud APIs or fully offline with Ollama.
-                        I'm based in Nagpur, Maharashtra, India, and open to AI engineering roles.
-                    </p>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I'm a B.Tech Computer Technology graduate (2026) from KITS Ramtek, focused on building
+                            retrieval-augmented generation and agentic LLM applications in Python.
+                        </p>
+                        <p>
+                            I like building the whole system: FastAPI backends, React frontends, retrieval pipelines
+                            and LLM integrations that run on cloud APIs or offline with Ollama. My projects include a
+                            RAG platform with a vector database written from scratch, a LangGraph agent that watches
+                            NSE stocks, and a security-first log analyzer where the LLM never sees raw logs.
+                        </p>
+                        <p>
+                            I test what I build and deploy it where I can. I'm based in Nagpur and open to AI
+                            engineering internships and full-time roles.
+                        </p>
+                    </div>
+                    <aside class="about-facts-card" aria-label="Quick facts">
+                        <h3 class="about-facts-title">Quick facts</h3>
+                        <ul class="about-facts-list">
+                            <li>Based in Nagpur, India</li>
+                            <li>B.Tech Computer Technology, 2026</li>
+                            <li>Focus: RAG and agentic LLM apps</li>
+                            <li>Open to: AI engineering internships and full-time roles</li>
+                        </ul>
+                    </aside>
                 </div>
             </div>
         </section>
@@ -160,10 +175,9 @@
                             <h3 class="project-title">AI Due Diligence Copilot</h3>
                             <p class="project-description">Full-stack RAG platform for querying SEC-style filings and uploaded documents with citation-grounded answers.</p>
                             <ul class="project-bullets">
-                                <li>Full-stack RAG platform (FastAPI + Vite) to query filings from 3 companies across SaaS, energy and biotech, plus custom uploads in 3 formats (PDF, TXT, MD).</li>
-                                <li>Vector database built from scratch in pure Python: cosine-similarity top-3 retrieval, JSON persistence, ChromaDB-compatible API.</li>
-                                <li>Citation-grounded answers using Gemini embeddings and LLM synthesis, citing the source document and filing section.</li>
-                                <li>Keyword-retrieval fallback so the app works without an API key; Chart.js financial dashboard and a 3-tier (Critical / High / Medium) risk register.</li>
+                                <li>Pure-Python vector DB with cosine-similarity top-3 retrieval, JSON persistence, and a ChromaDB-compatible API.</li>
+                                <li>FastAPI + Vite app for filings from 3 companies (SaaS, energy, biotech) and PDF/TXT/MD uploads, with Gemini embeddings and section-level citations.</li>
+                                <li>Keyword-retrieval fallback works without an API key, paired with a Chart.js dashboard and 3-tier (Critical / High / Medium) risk register.</li>
                             </ul>
                             <div class="project-tags">
                                 <span>Python</span>
@@ -207,9 +221,8 @@
                             <h3 class="project-title">Stock Monitor Agent</h3>
                             <p class="project-description">Agentic LangGraph workflow that monitors an NSE watchlist, runs root-cause analysis, and fires alerts across 3 channels.</p>
                             <ul class="project-bullets">
-                                <li>Agentic workflow in LangGraph that monitors an NSE stock watchlist and flags unusual moves using 3 triggers: price change %, volume spike and RSI.</li>
-                                <li>Automated root-cause analysis using Google News RSS headlines for each flagged stock; alerts sent over 3 channels (Telegram, SMTP email, SSE live stream).</li>
-                                <li>Kite-style 3-pane React UI with TradingView charts and SQLite persistence; runs on the Gemini free tier or local Ollama models.</li>
+                                <li>Flags unusual moves via price change %, volume spike, and RSI; explains causes from Google News RSS and sends alerts via Telegram, SMTP email, and SSE.</li>
+                                <li>Kite-style 3-pane React UI with TradingView charts and SQLite persistence; supports Gemini free tier or local Ollama models.</li>
                                 <li>26 automated tests (18 backend, 8 frontend).</li>
                             </ul>
                             <div class="project-tags">
@@ -236,41 +249,40 @@
                         </div>
                     </article>
 
-                    <!-- Project 3: PDF Chat & Chunking Studio -->
+                    <!-- Project 3: LogGuard AI -->
                     <article class="project-card">
-                        <!-- TODO: Add screenshot at /images/pdf-chat-chunking-studio.png (recommended 800×450px) -->
-                        <div class="project-media" aria-label="PDF Chat and Chunking Studio screenshot placeholder">
-                            <div class="project-media-placeholder">
-                                <i class="fa-regular fa-image" aria-hidden="true"></i>
-                                <span>screenshot coming soon</span>
-                            </div>
+                        <div class="project-media">
+                            <img src="/images/logguard-ai.png"
+                                 alt="LogGuard AI — severity summary (1 critical, 7 high) and Detected Alerts table showing lab-simulated compromise and brute-force alerts with MITRE ATT&amp;CK mappings"
+                                 loading="lazy"
+                                 width="720" height="405">
                         </div>
                         <div class="project-info">
                             <div class="project-header">
-                                <span class="project-category">RAG Experimentation Platform</span>
+                                <span class="project-category">Security-First Log Analysis</span>
                             </div>
-                            <h3 class="project-title">PDF Chat &amp; Chunking Studio</h3>
-                            <p class="project-description">Streamlit platform to benchmark chunking strategies and retrieval backends, with Altair dashboards and CSV/JSON export.</p>
+                            <h3 class="project-title">LogGuard AI</h3>
+                            <p class="project-description">Authentication log analyzer that separates deterministic threat detection from security-hardened Gemini alert triage.</p>
                             <ul class="project-bullets">
-                                <li>Streamlit platform to benchmark 4 chunking strategies (Recursive Character, Semantic, Sentence-Based, Fixed-Size) on chunk size, overlap and boundaries.</li>
-                                <li>Semantic chunking with TF-IDF and cosine similarity to detect topic shifts.</li>
-                                <li>3 retrieval/generation backends (local TF-IDF, OpenAI, Ollama), 2 fully offline, with Altair dashboards and CSV/JSON export.</li>
+                                <li>Parses Linux auth.log and Windows 4624/4625 exports and runs 6 configurable MITRE ATT&amp;CK detection rules.</li>
+                                <li>Gemini triage with input sanitization, strict Pydantic validation and fallback to deterministic rules; raw log lines are never sent to the LLM.</li>
+                                <li>FastAPI web UI and CLI with rate limiting, upload caps and suggest-only remediation commands.</li>
                             </ul>
                             <div class="project-tags">
                                 <span>Python</span>
-                                <span>Streamlit</span>
-                                <span>scikit-learn (TF-IDF)</span>
-                                <span>OpenAI API</span>
-                                <span>Ollama</span>
+                                <span>FastAPI</span>
+                                <span>Pydantic</span>
+                                <span>Google Gemini API</span>
+                                <span>MITRE ATT&amp;CK</span>
                                 <span>Pandas</span>
-                                <span>Altair</span>
+                                <span>pytest</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/Hatim-52/pdf-chat-and-chunking-studio"
+                                <a href="https://github.com/Hatim-52/LogGuard-ai-log-analyzer"
                                    class="project-link"
                                    target="_blank"
                                    rel="noopener noreferrer"
-                                   aria-label="GitHub repository for PDF Chat and Chunking Studio">
+                                   aria-label="GitHub repository for LogGuard AI">
                                     <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
                                 </a>
                             </div>
@@ -287,18 +299,38 @@
         <section id="skills" class="skills-section scroll-reveal">
             <div class="container">
                 <h2 class="section-title">Skills</h2>
-                <div class="skills-wrapper">
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">Languages</h3>
+                <div class="core-stack" aria-label="Core stack">
+                    <h3 class="core-stack-label">Core stack</h3>
+                    <div class="core-stack-group" role="list">
+                        <span class="skill-badge core-badge" role="listitem">Python</span>
+                        <span class="skill-badge core-badge" role="listitem">RAG</span>
+                        <span class="skill-badge core-badge" role="listitem">LangGraph</span>
+                        <span class="skill-badge core-badge" role="listitem">FastAPI</span>
+                        <span class="skill-badge core-badge" role="listitem">React</span>
+                        <span class="skill-badge core-badge" role="listitem">Gemini API</span>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+                            <h3 class="skills-card-title">Languages</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">Python</span>
                             <span class="skill-badge">JavaScript</span>
+                            <span class="skill-badge">SQL</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">GenAI / RAG</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+                            <h3 class="skills-card-title">GenAI / RAG</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">Retrieval-Augmented Generation</span>
                             <span class="skill-badge">Agentic AI</span>
@@ -308,42 +340,70 @@
                             <span class="skill-badge">Embeddings</span>
                             <span class="skill-badge">Semantic Search</span>
                             <span class="skill-badge">Chunking Strategies</span>
+                            <span class="skill-badge">Prompt Engineering</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">NLP / ML</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+                            <h3 class="skills-card-title">NLP / ML</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">TF-IDF</span>
                             <span class="skill-badge">Cosine Similarity</span>
                             <span class="skill-badge">scikit-learn</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">Backend</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+                            <h3 class="skills-card-title">Security</h3>
+                        </div>
+                        <div class="skills-group">
+                            <span class="skill-badge">MITRE ATT&amp;CK</span>
+                            <span class="skill-badge">Authentication Log Analysis</span>
+                            <span class="skill-badge">Prompt-Injection Defenses</span>
+                            <span class="skill-badge">LLM Output Validation</span>
+                        </div>
+                    </article>
+
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-server"></i></span>
+                            <h3 class="skills-card-title">Backend</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">FastAPI</span>
                             <span class="skill-badge">REST APIs</span>
-                            <span class="skill-badge">SQL</span>
+                            <span class="skill-badge">Pydantic</span>
                             <span class="skill-badge">SQLite</span>
-                            <span class="skill-badge">Server-Sent Events</span>
+                            <span class="skill-badge">Server-Sent Events (SSE)</span>
                             <span class="skill-badge">SMTP</span>
+                            <span class="skill-badge">pytest</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">Cloud / DevOps</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-cubes"></i></span>
+                            <h3 class="skills-card-title">Cloud / DevOps</h3>
+                        </div>
                         <div class="skills-group">
-                            <span class="skill-badge">AWS</span>
                             <span class="skill-badge">Docker</span>
-                            <span class="skill-badge">Kubernetes</span>
+                            <span class="skill-badge">Git</span>
+                            <span class="skill-badge">GitHub</span>
                             <span class="skill-badge">CI/CD</span>
+                            <span class="skill-badge">Render</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">Frontend / Data</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-display"></i></span>
+                            <h3 class="skills-card-title">Frontend / Data</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">React</span>
                             <span class="skill-badge">Vite</span>
@@ -355,20 +415,20 @@
                             <span class="skill-badge">NumPy</span>
                             <span class="skill-badge">yfinance</span>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="skills-category">
-                        <h3 class="skills-category-label">Tools / APIs</h3>
+                    <article class="skills-card" tabindex="0">
+                        <div class="skills-card-header">
+                            <span class="skills-card-icon" aria-hidden="true"><i class="fa-solid fa-plug"></i></span>
+                            <h3 class="skills-card-title">Tools / APIs</h3>
+                        </div>
                         <div class="skills-group">
                             <span class="skill-badge">OpenAI API</span>
                             <span class="skill-badge">Google Gemini API</span>
                             <span class="skill-badge">Ollama</span>
                             <span class="skill-badge">n8n</span>
-                            <span class="skill-badge">Git</span>
-                            <span class="skill-badge">GitHub</span>
-                            <span class="skill-badge">Render</span>
                         </div>
-                    </div>
+                    </article>
 
                 </div>
             </div>
