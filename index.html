@@ -65,46 +65,74 @@
              HERO SECTION
         ══════════════════════════════════════ -->
         <section id="hero" class="hero-section">
-            <div class="container hero-content">
-                <div class="badge fade-in">Open to AI engineering internships &amp; full-time roles</div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge fade-in">Open to AI engineering internships &amp; full-time roles</div>
 
-                <h1 class="hero-title fade-in">Hatim Noor</h1>
+                    <h1 class="hero-title fade-in">Hatim Noor</h1>
 
-                <p class="hero-subtitle fade-in">I build RAG and agentic LLM apps in Python.</p>
+                    <p class="hero-subtitle fade-in">I build RAG and agentic LLM apps in Python.</p>
 
-                <p class="hero-intro fade-in">
-                    B.Tech Computer Technology graduate (2026) building retrieval-augmented generation and agentic LLM applications in Python.
-                    Built end-to-end AI projects, including a deployed full-stack RAG platform.
-                </p>
+                    <p class="hero-intro fade-in">
+                        B.Tech Computer Technology graduate (2026) building retrieval-augmented generation and agentic LLM applications in Python.
+                        Built end-to-end AI projects, including a deployed full-stack RAG platform.
+                    </p>
 
-                <div class="hero-cta fade-in">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="https://drive.google.com/file/d/1Ew5ZeviOhp4l0XhM3Rbl3ee3YjKAjYMa/view?usp=drivesdk" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Resume
-                    </a>
-                    <a href="https://github.com/Hatim-52" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/hatim-noor52" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
-                    </a>
-                    <a href="mailto:hatimnoor9678@gmail.com" class="btn btn-secondary" aria-label="Send email">
-                        <i class="fa-regular fa-envelope" aria-hidden="true"></i> Email me
+                    <div class="hero-cta fade-in">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="https://drive.google.com/file/d/1Ew5ZeviOhp4l0XhM3Rbl3ee3YjKAjYMa/view?usp=drivesdk" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Resume
+                        </a>
+                        <a href="https://github.com/Hatim-52" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/hatim-noor52" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                        </a>
+                        <a href="mailto:hatimnoor9678@gmail.com" class="btn btn-secondary" aria-label="Send email">
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i> Email me
+                        </a>
+                    </div>
+
+                    <!-- Live demo card replacing the decorative 3D sphere -->
+                    <a href="https://ai-dd-copilot-f4g3.onrender.com/"
+                       class="hero-demo-card fade-in"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open live demo of AI Due Diligence Copilot">
+                        <div class="demo-card-inner">
+                            <span class="demo-label">Live demo</span>
+                            <span class="demo-title">AI Due Diligence Copilot</span>
+                            <span class="demo-url">ai-dd-copilot-f4g3.onrender.com <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                        </div>
                     </a>
                 </div>
 
-                <!-- Live demo card replacing the decorative 3D sphere -->
-                <a href="https://ai-dd-copilot-f4g3.onrender.com/"
-                   class="hero-demo-card fade-in"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Open live demo of AI Due Diligence Copilot">
-                    <div class="demo-card-inner">
-                        <span class="demo-label">Live demo</span>
-                        <span class="demo-title">AI Due Diligence Copilot</span>
-                        <span class="demo-url">ai-dd-copilot-f4g3.onrender.com <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+                <div class="hero-terminal-wrap fade-in">
+                    <div class="terminal-card">
+                        <div class="terminal-bar" aria-hidden="true">
+                            <span class="terminal-dots">
+                                <span class="terminal-dot dot-red"></span>
+                                <span class="terminal-dot dot-amber"></span>
+                                <span class="terminal-dot dot-green"></span>
+                            </span>
+                            <span class="terminal-label">logguard — sample output</span>
+                        </div>
+                        <pre class="terminal-body" tabindex="0"><code aria-label="Sample output from LogGuard AI"><span class="term-cmd">$ python -m logguard.cli synthetic_auth.log --default-year 2026 --no-llm</span>
+<span class="term-heading">=== LogGuard Analysis ===</span>
+<span class="term-meta">Lines processed: 146 | Parsed events: 146 | Skipped: 0</span>
+<span class="term-meta">Alerts detected: 19 (sorted by severity)</span>
+[1] <span class="term-crit">[CRITICAL]</span> <span class="term-rule">compromise_indicator</span> <span class="term-mitre">(T1110 - Brute Force (Followed by Valid Account Access))</span>
+    IPs: 203.0.113.99 | Users: erin | Triage (rule_fallback): verdict=<span class="term-crit">malicious</span> (confidence=0.95)
+[3] <span class="term-high">[HIGH]</span> <span class="term-rule">brute_force</span> <span class="term-mitre">(T1110.001 - Brute Force: Password Guessing)</span>
+    IPs: 203.0.113.10 | Users: root | Triage (rule_fallback): verdict=<span class="term-crit">malicious</span> (confidence=0.90)<span class="terminal-cursor" aria-hidden="true"></span></code></pre>
                     </div>
-                </a>
+                    <p class="hero-terminal-caption">
+                        <a href="https://github.com/Hatim-52/LogGuard-ai-log-analyzer" target="_blank" rel="noopener noreferrer">
+                            See the project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </p>
+                </div>
             </div>
 
             <div class="scroll-indicator fade-in" aria-hidden="true">
